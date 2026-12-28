@@ -1,0 +1,26 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "Arty/codmw2022/MP/Kortac/Horangi/DEAD/Sleeves"
+	"$bumpmap" "Arty/codmw2022/MP/Kortac/Horangi/DEAD/Sleeves_n"
+	"$phongexponenttexture"	"Arty/codmw2022/MP/Kortac/Horangi/DEAD/Sleeves_e"
+
+	$phong 1
+	$phongboost 5
+	$phongfresnelranges "[0.025 0.025 0.4]"
+	"$PhongDisableHalfLambert"  "1"
+    "$blendtintbybasealpha" "1"
+
+	$envmap					"env_cubemap"
+    "$envmaptint" "[0.3 0.3 0.3]"
+    "$normalmapalphaenvmapmask" "1"
+    "$envmapfresnel" "1"
+
+	"$lightwarptexture" "Arty/codmw2022/shared/lightwarp_soft" 
+    "$nocull" "1"
+	"$Color2"					"[ .82 .82 .82 ]"
+//  "$rimlight" "1"
+    "$rimlightexponent" "100"
+    "$rimmask" "1"
+    "$rimlightboost" "1"
+    "$phongalbedotint" "0"
+}
